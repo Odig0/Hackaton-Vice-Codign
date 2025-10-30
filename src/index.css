@@ -1,11 +1,10 @@
 body {
-  	margin: 0;
-  	padding: 0;
-  	font-family: sans-serif;
-  	
+	margin: 0;
+	padding: 0;
+	font-family: sans-serif;
 }
 #main{
-	background: url('img/game-bg.jpeg');
+	background: url('img/eth.jpg');
 	background-repeat: no-repeat;
 	background-position: cover;
 	background-size: cover;
